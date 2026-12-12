@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# The installer is command-line only; includes/, sql/ and cron/ carry their own deny rules
+<Files "install.php">
+    Require all denied
+</Files>
